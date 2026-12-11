@@ -1,0 +1,21 @@
+{
+  "name": "tamil-ai-music-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp MD Bot with Voice Note Music & Gemini AI",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@distube/ytdl-core": "latest",
+    "@google/genai": "latest",
+    "@whiskeysockets/baileys": "latest",
+    "express": "latest",
+    "ffmpeg-static": "latest",
+    "pino": "latest",
+    "yt-search": "latest"
+  }
+}
